@@ -4,8 +4,9 @@
 
 ### 🤖 AI & Data Science Student • Full-Stack Developer • AI Agent Builder
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=25&pause=1000&color=00C9FF&center=true&vCenter=true&width=750&lines=AI+%26+Data+Science+Student;Full+Stack+Developer;AI+Agent+Builder;Python+%7C+React+%7C+FastAPI;Building+Real-World+AI+Solutions;Always+Learning+Something+New+%F0%9F%9A%80" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1200&color=00C9FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;AI+Agent+Builder;Python+%7C+React+%7C+FastAPI;Building+Real-World+AI+Solutions" />
 
+<p>
 <a href="https://www.linkedin.com/in/nkishan574/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
@@ -13,10 +14,12 @@
 <a href="https://github.com/kishan574547">
 <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+</p>
 
 </div>
 
 ---
+
 
 ## 🧑‍💻 About Me
 
