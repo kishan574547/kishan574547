@@ -62,7 +62,6 @@ I enjoy turning real-world ideas into **useful, intelligent and user-friendly ap
 </div>
 
 ---
-
 # 🚀 Featured Projects
 
 <div align="center">
@@ -74,31 +73,27 @@ I enjoy turning real-world ideas into **useful, intelligent and user-friendly ap
 <table>
 <tr>
 
-<td width="48%" valign="top">
+<td width="50%" valign="top">
 
 ## 🧠 RedoraAI
 
-### Personal AI Executive Assistant
+**Personal AI Executive Assistant**
 
-An AI-powered productivity platform designed to help users manage **tasks, goals, habits, memories, career and everyday workflows** through intelligent AI assistance.
+AI-powered productivity platform for managing **tasks, goals, habits, memories, career and everyday workflows**.
 
-### ⚙️ How It Works
+**⚙️ Workflow**
 
-`User → AI Orchestrator → Agent → Tool / Memory → Action → Response`
+`User → AI → Agent → Tool/Memory → Action`
 
-### ✨ Highlights
+**✨ Features**
 
-🤖 Multi-Agent AI
-🧠 Long-Term Memory
-🎯 Goals & Tasks
-🔥 Habit Tracking
-📄 PDF Toolkit
-🎓 GPA Calculator
-💻 Code Sandbox
-📋 Resume ATS Checker
+🤖 Multi-Agent AI • 🧠 Long-Term Memory
+🎯 Goals & Tasks • 🔥 Habit Tracking
+📄 PDF Tools • 🎓 GPA Calculator
+💻 Code Sandbox • 📋 ATS Checker
 📊 Kaggle Integration
 
-**Built With**
+**🛠️ Built With**
 
 <img src="https://skillicons.dev/icons?i=python,fastapi,react,typescript,vite,tailwind,postgres" />
 
@@ -110,69 +105,25 @@ An AI-powered productivity platform designed to help users manage **tasks, goals
 
 </td>
 
-<td width="4%" align="center">
-
-### │
-
-### │
-
-### │
-
-### │
-
-### │
-
-### │
-
-### │
-
-### │
-
-### │
-
-### │
-
-### │
-
-### │
-
-### │
-
-### │
-
-### │
-
-### │
-
-### │
-
-### │
-
-</td>
-
-<td width="48%" valign="top">
+<td width="50%" valign="top">
 
 ## 💇 Smart Saloon
 
-### Online Salon Booking Platform
+**Online Salon Booking Platform**
 
-A professional salon website designed to make **service discovery and appointment booking** simple while keeping both the customer and salon owner informed.
+A modern salon website that allows customers to explore services and book appointments while keeping the **customer and salon owner informed**.
 
-### ⚙️ How It Works
+**⚙️ Workflow**
 
-`Customer → Service → Booking → EmailJS → Customer + Owner`
+`Customer → Service → Booking → EmailJS → Confirmation`
 
-### ✨ Highlights
+**✨ Features**
 
-💇 Service Showcase
-📅 Online Booking
-📧 Email Confirmation
-👤 Customer Notification
-🏪 Owner Notification
-📱 Responsive UI
-🎨 Modern Design
+💇 Service Showcase • 📅 Online Booking
+📧 Email Confirmation • 👤 Customer Notification
+🏪 Owner Notification • 📱 Responsive UI
 
-**Built With**
+**🛠️ Built With**
 
 <img src="https://skillicons.dev/icons?i=html,css,javascript" />
 
@@ -180,7 +131,7 @@ A professional salon website designed to make **service discovery and appointmen
 
 <br>
 
-**📌 Focus:** Customer experience + automated booking communication
+**📌 Focus:** Simple booking + automated communication
 
 </td>
 
@@ -188,30 +139,26 @@ A professional salon website designed to make **service discovery and appointmen
 
 <tr>
 
-<td width="48%" valign="top">
+<td width="50%" valign="top">
 
 ## 🏠 SriSaiRealEstate
 
-### Real Estate Web Platform
+**Real Estate Web Platform**
 
-A modern real-estate website created to help users **discover properties online** while giving the business owner a simple way to manage property listings.
+A modern real-estate website for exploring properties and managing property listings through an admin workflow.
 
-### ⚙️ How It Works
+**⚙️ Workflow**
 
-`Admin → Add / Edit Property → Database → Website → User → Property Details`
+`Admin → Property → Database → Website → User`
 
-### ✨ Highlights
+**✨ Features**
 
-🏘️ Property Listings
-➕ Add Properties
-✏️ Edit Properties
-🗑️ Delete Properties
-🔐 Admin Portal
-🗄️ Database Integration
-🔎 Property Details
-📱 Responsive UI
+🏘️ Property Listings • ➕ Add Property
+✏️ Edit Property • 🗑️ Delete Property
+🔐 Admin Portal • 🗄️ Database
+🔎 Property Details • 📱 Responsive UI
 
-**Built With**
+**🛠️ Built With**
 
 <img src="https://skillicons.dev/icons?i=html,css,javascript,nodejs,express,mongodb" />
 
@@ -221,52 +168,12 @@ A modern real-estate website created to help users **discover properties online*
 
 </td>
 
-<td width="4%" align="center">
-
-### │
-
-### │
-
-### │
-
-### │
-
-### │
-
-### │
-
-### │
-
-### │
-
-### │
-
-### │
-
-### │
-
-### │
-
-### │
-
-### │
-
-### │
-
-### │
-
-### │
-
-### │
-
-</td>
-
-<td width="48%" valign="top">
+<td width="50%" valign="top">
 
 ## 💡 What I Build
 
 🤖 **AI Applications**
-Intelligent assistants, AI agents & automation
+Intelligent assistants, agents & automation
 
 🌐 **Full-Stack Applications**
 Modern frontend + backend systems
@@ -274,25 +181,23 @@ Modern frontend + backend systems
 📊 **Data Solutions**
 Analytics, visualization & ML
 
-⚡ **Automation**
-Reducing repetitive work with intelligent workflows
+⚡ **Automation Tools**
+Smart workflows that reduce repetitive work
 
 ☁️ **Cloud Applications**
-Database-backed and deployable systems
+Database-backed & scalable solutions
 
 ### 🎯 Current Focus
 
-🧠 Agentic AI
-🔗 LLM Applications
-📚 RAG Systems
-⚙️ AI System Design
-🐳 Docker
-☁️ Cloud Deployment
+`Agentic AI` • `LLMs` • `RAG`
+`Multi-Agent Systems` • `AI System Design`
+`Docker` • `Cloud Deployment`
 
 </td>
 
 </tr>
 </table>
+
 
 ---
 
