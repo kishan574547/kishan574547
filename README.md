@@ -2,175 +2,302 @@
 
 # 👋 Hi, I'm **Nellaballi Kishan Kumar**
 
-### 🤖 AI & Data Science Student | Full-Stack Developer | AI Agent Builder
+### 🤖 AI & Data Science Student • Full-Stack Developer • AI Agent Builder
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=25&pause=1000&color=00C9FF&center=true&vCenter=true&width=750&lines=AI+%26+Data+Science+Student;Full+Stack+Developer;AI+Agent+Developer;Python+%7C+React+%7C+FastAPI;Building+Real-World+AI+Solutions;Always+Learning+Something+New+%F0%9F%9A%80" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=25&pause=1000&color=00C9FF&center=true&vCenter=true&width=750&lines=AI+%26+Data+Science+Student;Full+Stack+Developer;AI+Agent+Builder;Python+%7C+React+%7C+FastAPI;Building+Real-World+AI+Solutions;Always+Learning+Something+New+%F0%9F%9A%80" />
+
+<a href="https://www.linkedin.com/in/nkishan574/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+&nbsp;
+<a href="https://github.com/kishan574547">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 🧑‍💻 About Me
 
-I'm a **B.Tech Artificial Intelligence & Data Science student at Saveetha School of Engineering, Chennai**, passionate about building practical applications using **AI, Data Science and Full-Stack Development**.
+I'm a **B.Tech Artificial Intelligence & Data Science student at Saveetha School of Engineering, Chennai**, passionate about building practical solutions using **Artificial Intelligence, Data Science and Full-Stack Development**.
 
-I enjoy turning real-world problems into **useful, intelligent and user-friendly software**.
+I enjoy turning real-world ideas into **useful, intelligent and user-friendly applications**.
 
-```yaml
-🎓 Education   : B.Tech - Artificial Intelligence & Data Science
-🏫 University   : Saveetha School of Engineering
-📍 Location     : Chennai, India
-🤖 Focus        : AI • Machine Learning • AI Agents
-💻 Development  : Python • React • FastAPI • JavaScript
-📊 Data         : Data Analytics • Visualization • Machine Learning
+```text
+🎓  B.Tech AI & Data Science
+🏫  Saveetha School of Engineering
+📍  Chennai, India 🇮🇳
+🤖  AI • Machine Learning • AI Agents
+💻  Python • React • FastAPI
+📊  Data Analytics • Visualization
+🚀  Building real-world products
 ```
 
 ---
 
-## 🛠️ Tech Stack
+# ⚡ Tech Stack
 
-**Languages**
-`Python` `Java` `C` `C++` `JavaScript` `TypeScript` `SQL` `R`
+<div align="center">
 
-**AI & Data**
-`Machine Learning` `Generative AI` `Data Analytics` `Data Visualization` `NLP`
+### 👨‍💻 Languages
 
-**Web Development**
-`React` `FastAPI` `Flask` `Node.js` `HTML` `CSS` `Tailwind CSS`
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,javascript,typescript,html,css" />
 
-**Databases & Tools**
-`SQLAlchemy` `PostgreSQL` `SQLite` `MongoDB` `Supabase` `Git` `GitHub` `Docker` `VS Code` `Postman`
+### 🤖 AI • Data • Development
+
+<img src="https://skillicons.dev/icons?i=react,fastapi,flask,nodejs,tailwind" />
+
+### 🗄️ Databases
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase" />
+
+### ☁️ Tools • Cloud • DevOps
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,aws,vscode,postman,linux" />
+
+</div>
 
 ---
 
 # 🚀 Featured Projects
 
-## 🧠 RedoraAI — Personal AI Executive Assistant
+<div align="center">
 
-**Flagship AI Project**
+### Building practical products with AI, automation & modern web technologies.
 
-RedoraAI is an AI-powered productivity platform designed to help users manage **tasks, goals, habits, memories, career, learning and everyday workflows** through intelligent AI assistance.
+</div>
 
-### ⚙️ How It Works
+<table>
+<tr>
 
-`User Request → AI Orchestrator → Specialized Agent → Tool / Memory → Action → Response`
+<td width="48%" valign="top">
 
-### ✨ Key Features
+## 🧠 RedoraAI
 
-* 🤖 Multi-Agent AI Architecture
-* 🧠 Long-Term Memory
-* 💬 AI Chat Assistant
-* 🎯 Goals & Task Management
-* 🔥 Habit Tracking
-* 📄 PDF Analysis Toolkit
-* 🎓 GPA Calculator
-* 💻 Multi-Language Code Sandbox
-* 📋 Resume ATS Checker
-* 📊 Kaggle Dataset & Competition Explorer
-* 🔐 Authentication & Activity Tracking
+### Personal AI Executive Assistant
 
-**Built With:**
-`Python` `FastAPI` `React` `TypeScript` `Vite` `Tailwind CSS` `SQLAlchemy` `Alembic` `SQLite` `Supabase Auth` `Judge0` `Kaggle API`
-
-🔗 **Repository:** [RedoraAI](https://github.com/kishan574547/RedoraAI-)
-
----
-
-## 💇 Smart Saloon — Online Salon Booking
-
-A professional salon website that allows customers to explore services and **book appointments online** while keeping the salon owner informed.
+An AI-powered productivity platform designed to help users manage **tasks, goals, habits, memories, career and everyday workflows** through intelligent AI assistance.
 
 ### ⚙️ How It Works
 
-`Customer → Select Service → Enter Booking Details → Submit → EmailJS → Customer + Salon Owner Confirmation`
+`User → AI Orchestrator → Agent → Tool / Memory → Action → Response`
 
-### ✨ Key Features
+### ✨ Highlights
 
-* 💇 Service Showcase
-* 📅 Online Appointment Booking
-* 📧 Automatic Email Confirmation
-* 👤 Customer Booking Notification
-* 🏪 Salon Owner Notification
-* 📱 Responsive Design
-* 🎨 Modern Business UI
+🤖 Multi-Agent AI
+🧠 Long-Term Memory
+🎯 Goals & Tasks
+🔥 Habit Tracking
+📄 PDF Toolkit
+🎓 GPA Calculator
+💻 Code Sandbox
+📋 Resume ATS Checker
+📊 Kaggle Integration
 
-**Built With:**
-`HTML` `CSS` `JavaScript` `EmailJS`
+**Built With**
 
----
+<img src="https://skillicons.dev/icons?i=python,fastapi,react,typescript,vite,tailwind,postgres" />
 
-## 🏠 SriSaiRealEstate — Real Estate Platform
+`SQLAlchemy` `Alembic` `OpenRouter`
 
-A modern real-estate website created to provide users with an easy way to **explore properties and view detailed property information**, while allowing the business owner to manage listings.
+<br>
+
+🔗 **[View Repository →](https://github.com/kishan574547/RedoraAI-)**
+
+</td>
+
+<td width="4%" align="center">
+
+### │
+
+### │
+
+### │
+
+### │
+
+### │
+
+### │
+
+### │
+
+### │
+
+### │
+
+### │
+
+### │
+
+### │
+
+### │
+
+### │
+
+### │
+
+### │
+
+### │
+
+### │
+
+</td>
+
+<td width="48%" valign="top">
+
+## 💇 Smart Saloon
+
+### Online Salon Booking Platform
+
+A professional salon website designed to make **service discovery and appointment booking** simple while keeping both the customer and salon owner informed.
 
 ### ⚙️ How It Works
 
-`Admin → Add / Edit Property → Database → Website Listing → User → Property Details → Contact`
+`Customer → Service → Booking → EmailJS → Customer + Owner`
 
-### ✨ Key Features
+### ✨ Highlights
 
-* 🏘️ Property Listings
-* ➕ Add Properties
-* ✏️ Edit Properties
-* 🗑️ Delete Properties
-* 🔐 Admin Portal
-* 🗄️ Database Integration
-* 🔎 Property Details
-* 📱 Responsive UI
+💇 Service Showcase
+📅 Online Booking
+📧 Email Confirmation
+👤 Customer Notification
+🏪 Owner Notification
+📱 Responsive UI
+🎨 Modern Design
 
-**Built With:**
-`HTML` `CSS` `JavaScript` `Node.js` `Express.js` `MongoDB`
+**Built With**
 
----
+<img src="https://skillicons.dev/icons?i=html,css,javascript" />
 
-## 🛣️ AI Road Surface Damage Detection
+`EmailJS`
 
-A computer-vision based concept for detecting **road surface damage such as cracks and potholes** from images or CCTV infrastructure.
+<br>
 
-### ⚙️ How It Works
+**📌 Focus:** Customer experience + automated booking communication
 
-`Road Image / CCTV → Image Processing → AI Model → Damage Detection → Classification → Maintenance Insight`
+</td>
 
-### ✨ Key Features
+</tr>
 
-* 🕳️ Pothole Detection
-* 🧱 Crack Detection
-* 👁️ Computer Vision
-* 📸 Image Analysis
-* 🏗️ Infrastructure Monitoring
-* 📊 Damage Classification
+<tr>
 
-**Built With:**
-`Python` `OpenCV` `Machine Learning` `Deep Learning` `Computer Vision`
+<td width="48%" valign="top">
 
----
+## 🏠 SriSaiRealEstate
 
-## 📊 Exploratory Analysis of Indian Bus Fare
+### Real Estate Web Platform
 
-A data visualization project focused on understanding **Indian bus fare patterns** using statistical analysis and advanced plotting techniques.
+A modern real-estate website created to help users **discover properties online** while giving the business owner a simple way to manage property listings.
 
 ### ⚙️ How It Works
 
-`Dataset → Data Cleaning → Transformation → Statistical Analysis → Visualization → Insights`
+`Admin → Add / Edit Property → Database → Website → User → Property Details`
 
-### ✨ Key Features
+### ✨ Highlights
 
-* 📊 Fare Distribution Analysis
-* 📈 Trend Analysis
-* 🔍 Outlier Detection
-* 🔗 Multivariate Analysis
-* 📉 Distribution Visualization
-* 🌳 Hierarchical Visualization
-* 📋 Summary Analysis
+🏘️ Property Listings
+➕ Add Properties
+✏️ Edit Properties
+🗑️ Delete Properties
+🔐 Admin Portal
+🗄️ Database Integration
+🔎 Property Details
+📱 Responsive UI
 
-**Built With:**
-`R` `ggplot2` `Python` `Pandas` `NumPy` `Matplotlib` `Data Visualization`
+**Built With**
+
+<img src="https://skillicons.dev/icons?i=html,css,javascript,nodejs,express,mongodb" />
+
+<br>
+
+🔗 **[View Repository →](https://github.com/kishan574547/srisaireal-estate)**
+
+</td>
+
+<td width="4%" align="center">
+
+### │
+
+### │
+
+### │
+
+### │
+
+### │
+
+### │
+
+### │
+
+### │
+
+### │
+
+### │
+
+### │
+
+### │
+
+### │
+
+### │
+
+### │
+
+### │
+
+### │
+
+### │
+
+</td>
+
+<td width="48%" valign="top">
+
+## 💡 What I Build
+
+🤖 **AI Applications**
+Intelligent assistants, AI agents & automation
+
+🌐 **Full-Stack Applications**
+Modern frontend + backend systems
+
+📊 **Data Solutions**
+Analytics, visualization & ML
+
+⚡ **Automation**
+Reducing repetitive work with intelligent workflows
+
+☁️ **Cloud Applications**
+Database-backed and deployable systems
+
+### 🎯 Current Focus
+
+🧠 Agentic AI
+🔗 LLM Applications
+📚 RAG Systems
+⚙️ AI System Design
+🐳 Docker
+☁️ Cloud Deployment
+
+</td>
+
+</tr>
+</table>
 
 ---
 
-## 🏆 Certifications
+# 🏆 Certifications
 
-| Certification                                           | Organization      |
+<div align="center">
+
+| 🏅 Certification                                        | 🏢 Organization   |
 | ------------------------------------------------------- | ----------------- |
 | 🥇 Introduction to Internet of Things **(Elite – 75%)** | NPTEL             |
 | ☁️ Cloud Security Essentials                            | AWS               |
@@ -179,28 +306,46 @@ A data visualization project focused on understanding **Indian bus fare patterns
 | 🧠 GenAI Powered Data Analytics                         | Tata — Forage     |
 | 💡 GenAI Assurance Workshop                             | Academic Workshop |
 
----
-
-## 🌱 Currently Learning
-
-`Agentic AI` • `LLMs` • `RAG` • `Multi-Agent Systems` • `AI System Design`
-`FastAPI` • `React + TypeScript` • `Docker` • `PostgreSQL` • `Cloud Deployment`
+</div>
 
 ---
 
-## 🎯 What I Love Building
+# 🌱 Currently Learning
 
-🤖 AI-Powered Applications
-🧠 Intelligent Agents
-📊 Data Analytics Systems
-🌐 Full-Stack Applications
-⚡ Automation Tools
-☁️ Cloud-Based Solutions
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,react,typescript,fastapi,docker,kubernetes,postgres,aws" />
+
+<br><br>
+
+`Agentic AI` • `LLMs` • `RAG` • `Multi-Agent Systems`
+`AI System Design` • `Backend Engineering` • `Cloud Deployment`
+
+</div>
+
+---
+
+# 🎯 My Interests
+
+<div align="center">
+
+🤖 Artificial Intelligence   •  
+🧠 Machine Learning   •  
+📊 Data Science   •  
+🌐 Full-Stack Development
+
+⚡ Automation   •  
+☁️ Cloud Computing   •  
+🧩 AI Agents   •  
 💡 Real-World Problem Solving
+
+</div>
 
 ---
 
 <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer"/>
 
 ## 💙 Thanks for visiting my profile!
 
@@ -209,11 +354,7 @@ A data visualization project focused on understanding **Indian bus fare patterns
 ### 💻 Build • Learn • Experiment • Repeat 🚀
 
 <a href="https://www.linkedin.com/in/nkishan574/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://github.com/kishan574547">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Nellaballi_Kishan_Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 </div>
