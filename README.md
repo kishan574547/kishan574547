@@ -1,268 +1,152 @@
 <div align="center">
 
-# 👋 Hi, I'm **Nellaballi Kishan Kumar**
+<img src="./assets/hero.svg" width="100%" alt="Nellaballi Kishan Kumar, AI and Full-Stack Developer"/>
 
-### 🤖 AI & Data Science Student • Full-Stack Developer • AI Agent Builder
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1200&color=8B5CF6&center=true&vCenter=true&width=700&lines=Building+AI+that+actually+ships;Multi-Agent+Systems+%7C+RAG+%7C+Computer+Vision;Open+to+Internships+%26+Placements" alt="Typing intro"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1200&color=00C9FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;AI+Agent+Builder;Python+%7C+React+%7C+FastAPI;Building+Real-World+AI+Solutions" />
-
-<p>
-<a href="https://www.linkedin.com/in/nkishan574/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://github.com/kishan574547">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00C9FF?style=for-the-badge&logo=vercel&logoColor=white)](https://n-kishan-kumar-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nkishan574/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/kishan574547/)
+[![Email](https://img.shields.io/badge/Email-Say_Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nelaballikishanreddy@gmail.com)
 
 </div>
-
----
-
 
 ## 🧑‍💻 About Me
 
-I'm a **B.Tech Artificial Intelligence & Data Science student at Saveetha School of Engineering, Chennai**, passionate about building practical solutions using **Artificial Intelligence, Data Science and Full-Stack Development**.
-
-I enjoy turning real-world ideas into **useful, intelligent and user-friendly applications**.
-
-```text
-🎓  B.Tech AI & Data Science
-🏫  Saveetha School of Engineering
-📍  Chennai, India 🇮🇳
-🤖  AI • Machine Learning • AI Agents
-💻  Python • React • FastAPI
-📊  Data Analytics • Visualization
-🚀  Building real-world products
+```yaml
+name: Nellaballi Kishan Kumar
+degree: B.Tech Artificial Intelligence & Data Science
+college: Saveetha School of Engineering, Chennai
+cgpa: 9.24 / 10
+award: Best Student Award 2025
+focus: [Agentic AI, RAG, Multi-Agent Systems, Full-Stack]
+status: Open to internships and placements
 ```
 
----
-
-# ⚡ Tech Stack
-
-<div align="center">
-
-### 👨‍💻 Languages
-
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,javascript,typescript,html,css" />
-
-### 🤖 AI • Data • Development
-
-<img src="https://skillicons.dev/icons?i=react,fastapi,flask,nodejs,tailwind" />
-
-### 🗄️ Databases
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase" />
-
-### ☁️ Tools • Cloud • DevOps
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,aws,vscode,postman,linux" />
-
-</div>
-
----
-# 🚀 Featured Projects
-
-<div align="center">
-
-### Building practical products with AI, automation & modern web technologies.
-
-</div>
+## 🚀 Featured Projects
 
 <table>
 <tr>
-
 <td width="50%" valign="top">
 
-## 🧠 RedoraAI
+### 🧠 RedoraAI
+Personal AI executive assistant with multi-agent routing, long-term memory and 9+ tools.
 
-**Personal AI Executive Assistant**
+`FastAPI` `React` `TypeScript` `PostgreSQL`
 
-AI-powered productivity platform for managing **tasks, goals, habits, memories, career and everyday workflows**.
-
-**⚙️ Workflow**
-
-`User → AI → Agent → Tool/Memory → Action`
-
-**✨ Features**
-
-🤖 Multi-Agent AI • 🧠 Long-Term Memory
-🎯 Goals & Tasks • 🔥 Habit Tracking
-📄 PDF Tools • 🎓 GPA Calculator
-💻 Code Sandbox • 📋 ATS Checker
-📊 Kaggle Integration
-
-**🛠️ Built With**
-
-<img src="https://skillicons.dev/icons?i=python,fastapi,react,typescript,vite,tailwind,postgres" />
-
-`SQLAlchemy` `Alembic` `OpenRouter`
-
-<br>
-
-🔗 **[View Repository →](https://github.com/kishan574547/RedoraAI-)**
+[**Live Demo**](https://redora-ai.vercel.app/) • [**Code**](https://github.com/kishan574547/RedoraAI-)
 
 </td>
-
 <td width="50%" valign="top">
 
-## 💇 Smart Saloon
+### 📚 AI Knowledge Agent
+Multi-tenant RAG platform with isolated retrieval and cited answers.
 
-**Online Salon Booking Platform**
+`pgvector` `Gemini` `Supabase` `FastAPI`
 
-A modern salon website that allows customers to explore services and book appointments while keeping the **customer and salon owner informed**.
-
-**⚙️ Workflow**
-
-`Customer → Service → Booking → EmailJS → Confirmation`
-
-**✨ Features**
-
-💇 Service Showcase • 📅 Online Booking
-📧 Email Confirmation • 👤 Customer Notification
-🏪 Owner Notification • 📱 Responsive UI
-
-**🛠️ Built With**
-
-<img src="https://skillicons.dev/icons?i=html,css,javascript" />
-
-`EmailJS`
-
-<br>
-
-**📌 Focus:** Simple booking + automated communication
+[**Live Demo**](https://rag-ai-agents-platform.vercel.app) • [**Code**](https://github.com/kishan574547/AI-Knowledge-Agent-Platform)
 
 </td>
-
 </tr>
-
 <tr>
+<td valign="top">
 
-<td width="50%" valign="top">
+### 🛣️ Pothole Detection
+Real-time pothole detection with severity assessment.
 
-## 🏠 SriSaiRealEstate
+`YOLOv4-Tiny` `OpenCV` `FastAPI` `Docker`
 
-**Real Estate Web Platform**
-
-A modern real-estate website for exploring properties and managing property listings through an admin workflow.
-
-**⚙️ Workflow**
-
-`Admin → Property → Database → Website → User`
-
-**✨ Features**
-
-🏘️ Property Listings • ➕ Add Property
-✏️ Edit Property • 🗑️ Delete Property
-🔐 Admin Portal • 🗄️ Database
-🔎 Property Details • 📱 Responsive UI
-
-**🛠️ Built With**
-
-<img src="https://skillicons.dev/icons?i=html,css,javascript,nodejs,express,mongodb" />
-
-<br>
-
-🔗 **[View Repository →](https://github.com/kishan574547/srisaireal-estate)**
+[**Live Demo**](https://pothole-detection-system-five.vercel.app/) • [**Code**](https://github.com/kishan574547/pothole_detection_system)
 
 </td>
+<td valign="top">
 
-<td width="50%" valign="top">
+### 🏠 Sri Sai Real Estate
+Property listings with an admin portal and searchable catalogue.
 
-## 💡 What I Build
+`Node.js` `Express` `MongoDB`
 
-🤖 **AI Applications**
-Intelligent assistants, agents & automation
-
-🌐 **Full-Stack Applications**
-Modern frontend + backend systems
-
-📊 **Data Solutions**
-Analytics, visualization & ML
-
-⚡ **Automation Tools**
-Smart workflows that reduce repetitive work
-
-☁️ **Cloud Applications**
-Database-backed & scalable solutions
-
-### 🎯 Current Focus
-
-`Agentic AI` • `LLMs` • `RAG`
-`Multi-Agent Systems` • `AI System Design`
-`Docker` • `Cloud Deployment`
+[**Live Demo**](https://srisairealestate.vercel.app/) • [**Code**](https://github.com/kishan574547/srisaireal-estate)
 
 </td>
+</tr>
+<tr>
+<td valign="top">
 
+### 🔑 RentProof
+Move-in and move-out deposit evidence for tenants and owners.
+
+`Firebase` `Cloudinary`
+
+</td>
+<td valign="top">
+
+### 🍱 AnnaShare
+Connects surplus food donors with NGOs.
+
+`Firebase` `Cloudinary` `Vercel` `Render`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 💇 Smart Salon
+Online booking with email confirmation to customer and owner.
+
+`HTML` `CSS` `JavaScript` `EmailJS`
+
+[**Live Demo**](https://smartsalon-two.vercel.app/) • [**Code**](https://github.com/kishan574547/smartsalon)
+
+</td>
+<td valign="top">
+
+### 📊 ML & Data Work
+🛡️ Phishing website detection (team capstone)<br>
+💳 Fraud detection, ~91% accuracy<br>
+🩺 Healthcare risk EDA
+
+`Python` `Scikit-learn` `Pandas` `Matplotlib`
+
+</td>
 </tr>
 </table>
 
-
----
-
-# 🏆 Certifications
+## ⚡ Tech Stack
 
 <div align="center">
 
-| 🏅 Certification                                        | 🏢 Organization   |
-| ------------------------------------------------------- | ----------------- |
-| 🥇 Introduction to Internet of Things **(Elite – 75%)** | NPTEL             |
-| ☁️ Cloud Security Essentials                            | AWS               |
-| 🤖 Introduction to Generative AI                        | AWS               |
-| 📊 Data Analytics Job Simulation                        | Deloitte — Forage |
-| 🧠 GenAI Powered Data Analytics                         | Tata — Forage     |
-| 💡 GenAI Assurance Workshop                             | Academic Workshop |
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,html,css,react,vite,tailwind,nodejs&perline=12" alt="Languages and web"/>
+<br>
+<img src="https://skillicons.dev/icons?i=express,fastapi,flask,opencv,sklearn,postgres,mysql,mongodb,supabase,firebase,aws,docker&perline=12" alt="Backend, ML, databases and cloud"/>
+<br>
+<img src="https://skillicons.dev/icons?i=kubernetes,git,github,linux,vscode,postman,vercel&perline=12" alt="Tools"/>
 
 </div>
 
----
-
-# 🌱 Currently Learning
+## 🏅 Certifications
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,react,typescript,fastapi,docker,kubernetes,postgres,aws" />
-
-<br><br>
-
-`Agentic AI` • `LLMs` • `RAG` • `Multi-Agent Systems`
-`AI System Design` • `Backend Engineering` • `Cloud Deployment`
+| Certification | Issuer |
+|:--|:--|
+| 🥇 **OCI 2025 Certified Generative AI Professional** | Oracle University |
+| 🎖️ **Introduction to Internet of Things (Elite, 75%)** | NPTEL |
+| ☁️ Cloud Security Essentials | AWS |
+| 🤖 Introduction to Generative AI | AWS |
+| 📊 Data Analytics Job Simulation | Deloitte (Forage) |
+| 🧠 GenAI Powered Data Analytics Job Simulation | Tata (Forage) |
 
 </div>
 
----
-
-# 🎯 My Interests
+## 🌌 My Contributions in 3D
 
 <div align="center">
 
-🤖 Artificial Intelligence   •  
-🧠 Machine Learning   •  
-📊 Data Science   •  
-🌐 Full-Stack Development
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
 
-⚡ Automation   •  
-☁️ Cloud Computing   •  
-🧩 AI Agents   •  
-💡 Real-World Problem Solving
+### 💻 Build • Learn • Ship 🚀
 
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer"/>
-
-## 💙 Thanks for visiting my profile!
-
-⭐ **If you like my projects, consider giving them a star.**
-
-### 💻 Build • Learn • Experiment • Repeat 🚀
-
-<a href="https://www.linkedin.com/in/nkishan574/">
-<img src="https://img.shields.io/badge/LinkedIn-Nellaballi_Kishan_Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a1a,50:5b21b6,100:00a6d6&height=110&section=footer" width="100%" alt=""/>
 
 </div>
