@@ -15,22 +15,47 @@
 
 <div align="center"><img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=26&pause=3000&color=8B5CF6&center=true&vCenter=true&width=600&height=50&lines=About+Me" alt="About Me"/></div>
 
-```yaml
-name: Nellaballi Kishan Kumar
-degree: B.Tech Artificial Intelligence & Data Science
-college: Saveetha School of Engineering, Chennai
-cgpa: 9.24 / 10
-award: Best Student Award 2025
-focus: [Agentic AI, RAG, Multi-Agent Systems, Full-Stack]
-status: Open to internships and placements
-```
+<div align="center">
 
-```mermaid
-flowchart LR
-    A([💡 Idea]) --> B([🧠 AI Agent]) --> C([🛠️ Tools and Memory]) --> D([🚀 Shipped Product])
-    classDef n fill:#1e1b4b,stroke:#8b5cf6,color:#ffffff,stroke-width:2px
-    class A,B,C,D n
-```
+### I build AI that doesn’t just answer. It takes action. ⚡
+
+<img src="https://img.shields.io/badge/CGPA-9.24%2F10-8B5CF6?style=for-the-badge" alt="CGPA 9.24 out of 10"/>
+<img src="https://img.shields.io/badge/Best_Student_Award-2025-F59E0B?style=for-the-badge" alt="Best Student Award 2025"/>
+<img src="https://img.shields.io/badge/Oracle_Certified-GenAI_Professional-C74634?style=for-the-badge" alt="Oracle Certified Generative AI Professional"/>
+<img src="https://img.shields.io/badge/Status-Open_to_Internships-16A34A?style=for-the-badge" alt="Open to internships"/>
+
+</div>
+
+I’m **Kishan**, a B.Tech **Artificial Intelligence & Data Science** student at **Saveetha School of Engineering, Chennai**. I take ideas all the way from a blank file to a **live product**.
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+
+### 🧠<br>AI Agents
+Multi-agent systems and RAG with long-term memory
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### 🌐<br>Full-Stack
+React and FastAPI apps, built and deployed end to end
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### 📊<br>Data & ML
+Fraud detection, phishing detection and computer vision
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+**💡 Idea** &nbsp;➜&nbsp; **🧠 AI Agent** &nbsp;➜&nbsp; **🛠️ Tools & Memory** &nbsp;➜&nbsp; **🚀 Shipped Product**
+
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a1a,50:8b5cf6,100:00a6d6&height=3&section=header" width="100%" alt=""/>
 
